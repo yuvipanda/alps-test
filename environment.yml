@@ -4,6 +4,7 @@ channels:
 dependencies:
   - python=3.13
   - nbclassic
+  - ipywidgets<8
   - appmode
   - scipy
   - matplotlib
